@@ -345,16 +345,6 @@ b,strong{font-weight:600}
 .work-media img{transition:transform .7s var(--ease)}
 .work-btn:hover .work-media img{transform:scale(1.035)}
 
-.data-panel{
-  display:flex;flex-direction:column;justify-content:space-between;
-  background:var(--ink);color:#fff;padding:22px 22px 20px;
-  aspect-ratio:4/3;
-}
-.dp-label{font-size:9.5px;letter-spacing:.18em;color:#8E96A3;text-transform:uppercase}
-.dp-row{display:flex;align-items:baseline;gap:5px;border-top:1px solid #2E3746;padding-top:10px}
-.dp-row b{font-size:clamp(22px,2.2vw,30px);font-weight:600;letter-spacing:-0.03em}
-.dp-row i{font-style:normal;font-size:var(--fs-xs);color:var(--coral)}
-.dp-row em{margin-left:auto;font-style:normal;font-size:9.5px;letter-spacing:.06em;color:#8E96A3}
 
 /* ------------------------------------------------------------ contact */
 .section--contact{padding-bottom:clamp(64px,7vw,96px)}
@@ -375,7 +365,6 @@ b,strong{font-weight:600}
   word-break:break-word;
 }
 a.contact-v:hover{color:var(--coral-ink);border-color:var(--coral)}
-.contact-v.is-plain{border-bottom:0;font-size:clamp(18px,1.9vw,24px);color:var(--ink-2)}
 .copy-btn{
   font:inherit;font-size:var(--fs-micro);letter-spacing:.08em;
   background:none;border:1px solid var(--line-d);color:var(--ink-2);
@@ -556,7 +545,6 @@ a.contact-v:hover{color:var(--coral-ink);border-color:var(--coral)}
   .work-body{order:2}
   .work-title{font-size:22px}
   .work-more{padding-top:16px}
-  .dp-row b{font-size:26px}
 
   .contact-list li{grid-template-columns:1fr auto;gap:6px 16px;padding:16px 0}
   .contact-k{grid-column:1 / -1}
